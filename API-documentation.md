@@ -51,3 +51,17 @@
     Authorization: token
   }
 ```
+
+**Comments**
+
+- Create Comment
+```
+  POST base_url/publications/:publication_id/comments
+
+  Header {
+    Authorization: token
+  }
+  body: {
+    comment: stirng;
+  }
+```
