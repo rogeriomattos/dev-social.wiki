@@ -40,3 +40,14 @@
     description: stirng;
   }
 ```
+
+**Likes**
+
+- Create like
+```
+  POST base_url/publications/:publication_id/likes
+
+  Header {
+    Authorization: token
+  }
+```
