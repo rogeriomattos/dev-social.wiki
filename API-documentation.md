@@ -23,6 +23,17 @@
   }
 ```
 
+- Update user
+```
+UPDATE base_url/users/:id
+
+body: {
+  name: string;
+  email: string;
+  bio: string;
+}
+```
+
 - Get user
 ```
   GET base_url/users/:id
@@ -51,6 +62,16 @@
     Authorization: token
   }
 ```
+
+- Delete like
+```
+  DELETE base_url/publications/:publication_id/likes
+
+  Header {
+    Authorization: token
+  }
+```
+
 
 **Comments**
 
